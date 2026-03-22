@@ -1,0 +1,3 @@
+C:/Users/Joytr/Desktop/Mega/Fall 2025/CS 210/Mini Universal/build/CMakeFiles/MiniUniversal.dir
+C:/Users/Joytr/Desktop/Mega/Fall 2025/CS 210/Mini Universal/build/CMakeFiles/edit_cache.dir
+C:/Users/Joytr/Desktop/Mega/Fall 2025/CS 210/Mini Universal/build/CMakeFiles/rebuild_cache.dir

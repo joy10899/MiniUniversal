@@ -1,0 +1,9 @@
+# ninja log v7
+41	1128	7869237827005970	CMakeFiles/MiniUniversal.dir/imgui/imgui_impl_opengl3.cpp.obj	7c87d7369388bdfc
+35	1175	7869237826943203	CMakeFiles/MiniUniversal.dir/imgui/imgui_impl_sdl2.cpp.obj	b0fa44d64d4d87f
+17	1744	7869260505441256	CMakeFiles/MiniUniversal.dir/main.cpp.obj	1afad6deff2f2030
+31	1656	7869237826896462	CMakeFiles/MiniUniversal.dir/imgui/imgui_tables.cpp.obj	690767787434b159
+24	2461	7869237826778691	CMakeFiles/MiniUniversal.dir/imgui/imgui_draw.cpp.obj	32e75c1f32e9a633
+28	2607	7869237826860482	CMakeFiles/MiniUniversal.dir/imgui/imgui_widgets.cpp.obj	3683063783a45e8b
+21	3267	7869237826778691	CMakeFiles/MiniUniversal.dir/imgui/imgui.cpp.obj	c41addb17292e429
+1745	1917	7869260522783847	MiniUniversal.exe	8eb3b1e3b9ea9889
