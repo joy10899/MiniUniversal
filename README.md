@@ -1,60 +1,33 @@
 # MiniUniversal
 
 ## Project Overview
-MiniUniversal is a versatile application designed for [short description]. This project aims to [elaborate goals].
+MiniUniversal is a C++ application designed for simulation different rides of theme park. This project aims to demonstrate understanding of data structures.
 
-## Features
-- Feature 1
-- Feature 2
-- Feature 3
+## Core Data Structures
+This project demonstrates several classic data structures implemented in C++ and used throughout the app:
 
-## Requirements
-- Requirement 1
-- Requirement 2
-- Requirement 3
+- **Queue (Singly Linked List)** — `RideQueue` (`RideQueue.h`)
+  - Node: `GuestNode { name, ticketNumber, next }`
+  - Operations: `joinLine()` (enqueue), `admitGuest()` (dequeue)
 
-## Installation Steps
-1. Step 1: [Instructions]
-2. Step 2: [Instructions]
-3. Step 3: [Instructions]
+- **Stack (Singly Linked List)** — `TrackStack` (`TrackStack.h`)
+  - Node: `TrackPiece { type, next }`
+  - Operations: `addPiece()` (push), `undoLastPiece()` (pop)
 
-## Usage Examples
-```bash
-# Example command 1
-command --option
+- **Max Heap (Vector-backed Binary Heap)** — `JurassicHeap` (`JurassicHeap.h`)
+  - Element: `Alert { description, dangerLevel }`
+  - Storage: `vector<Alert> heap`
+  - Operations: `reportEmergency()` (push), `resolveEmergency()` (pop max), `getCurrentThreat()` (peek)
 
-# Example command 2
-command --another-option
-```
+- **Hash Table (Separate Chaining)** — `LockerHashTable` (`LockerHash.h`)
+  - Element: `LockerItem { guestName, item }`
+  - Storage: `list<LockerItem> table[TABLE_SIZE]` with `TABLE_SIZE = 10`
+  - Operations: `checkIn()` (insert), `retrieveItem()` (search), `checkOut()` (remove)
 
-## Configuration
-- [Configuration options if applicable]
+- **Graph (Adjacency List) + BFS Shortest Path** — `ParkGraph` (`ParkGraph.h`)
+  - Storage: `map<string, vector<string>> adjList`
+  - Operations: `addLocation()`, `addPath()` (undirected edge), `getShortestPath()` (BFS)
 
-## Development Instructions
-1. Step to set up development environment.
-2. Step to run local server.
-
-## Testing Instructions
-1. Step to run tests.
-2. Step to check coverage.
-
-## Project Structure
-```
-/path/to/project
-├── /src       # Source code
-├── /tests     # Unit tests
-├── README.md  # This file
-```
-
-## Contribution Guidelines
-- Fork the repository.
-- Create a new branch for features or fixes.
-- Submit a pull request.
-
-## License
-This project is licensed under [LICENSE NAME].
-
-## Contact
-For further inquiries, please contact **joy10899**.
-
-**Note:** Sections can be adjusted once the codebase is reviewed.
+- **AVL Tree (Self-balancing BST)** — `ScoreAVL` (`ScoreAVL.h`)
+  - Node: `ScoreNode { score, name, left, right, height }`
+  - Operations: `addScore()` (insert w/ rotations), `getSortedList()` (leaderboard via reverse in-order)
